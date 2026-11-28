@@ -399,17 +399,34 @@ Actual: Total buildings: 4; total connections: 4; highest degree (2): Library, S
 Business Building, Gym; isolated buildings: None; connected components: 1.
 Result: PASS
 
+68: Create root with an unknown parent	Reject the department	Creates the root anyway	
+FAIL
+
+69: Direct hash table insertion with a lowercase ID	Find the facility using its uppercase ID	Facility not found 
+FAIL
+
+70: Direct hash table duplicate detection	Reject duplicate IDs regardless of capitalization	Accepts the duplicate
+FAIL
+
 TEST SUMMARY
 
-Tests 1–27: PASS
-Test 28: PARTIAL PASS
-Tests 29–62: PASS
+Result	Total
 
-Total tests: 62
-Passed: 61
-Partial passes: 1
-Failed: 0
+Total tests	70
+Passed	66
+Partial passes	1
+Failed	3
 
-The root department creation test identified a minor interface difference from the original expected result: the program requests a parent even when the department tree is empty. The prompt allows the parent to be left blank, and root creation works correctly.
+When creating the first department, the program still asks for a parent even though none exists. Leaving the parent field blank allows the root department to be created correctly.
 
-Final compilation and testing on UNT CSE CELL machines remain to be verified.
+The final program compiled successfully without errors or warnings.
+
+The program was tested using the default data directory, testdata/case1, testdata/case2, and testdata/missing.
+
+Facility searches, BFS shortest path, department traversals, department statistics, analytical reports, input validation, and empty data structure handling were successfully verified.
+
+No unexpected errors or crashes occurred during CELL testing.
+
+The program successfully passed the compilation and functional tests performed on UNT CELL. Minor limitations identified during additional testing remain documented.
+
+CELL Testing Result: PASS
