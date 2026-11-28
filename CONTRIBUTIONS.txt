@@ -62,6 +62,12 @@ DepartmentNode
 
 DepartmentTree
 
+Postorder Traversal
+
+Level-Order Traversal
+
+Department Statistics
+
 Contributions:
 
 Created the DepartmentNode and DepartmentTree header files.
@@ -71,6 +77,14 @@ Developed the initial department tree structure.
 Defined functions for adding departments, searching, displaying the hierarchy, and preorder traversal.
 
 Contributed to the department hierarchy design.
+
+Implemented recursive postorder traversal.
+
+Implemented level-order traversal using a queue.
+
+Implemented department statistics to calculate total departments, leaf departments, and tree height.
+
+Prepared department tree tests for the sample tree, empty tree, and root-only tree
 
 
 
