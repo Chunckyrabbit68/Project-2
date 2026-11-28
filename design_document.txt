@@ -134,25 +134,29 @@ Two vectors are used to store category names and their corresponding counts.
 
 The program examines each facility and increases the count of its category. If the category does not already exist in the vector, it is added.
 
+Categories are grouped regardless of capitalization while preserving the original spelling of the first accepted category.
+
 The percentage of each category is calculated using:
 
 Percentage = (Category count / Total facilities) * 100
 
-The report also displays the total number of facilities.
+Percentages are displayed with one decimal place.
+
+The report also displays the total number of facilities. If no facilities are loaded, the report displays a total of zero without dividing by zero.
 
 GRAPH CONNECTIVITY REPORT
 
 The graph connectivity report displays the total number of buildings, total connections, buildings with the highest degree, isolated buildings, and number of connected components.
 
-The highest degree is determined by examining the size of each building's adjacency list.
+The highest degree is determined by examining the size of each building's adjacency list. All buildings tied for the highest degree are displayed.
 
-Isolated buildings are identified by checking for empty adjacency lists.
+Isolated buildings are identified by checking for empty adjacency lists. If no isolated buildings exist, the program displays "None".
 
 Connected components are calculated using BFS. Each BFS starting from an unvisited building identifies a new connected component.
 
 DEPARTMENT STATISTICS
 
-The department statistics report displays the total number of departments, number of leaf departments, and tree height.
+The department statistics report displays the total number of departments, number of leaf departments, tree height, and maximum number of children.
 
 A recursive function visits each department and increases the total department count.
 
@@ -160,7 +164,9 @@ Departments with no children are counted as leaf departments.
 
 Tree height is calculated by keeping track of the maximum depth reached during traversal.
 
-The root department has a depth of 0. An empty tree displays zero departments, zero leaves, and a height of N/A.
+The maximum number of children is calculated by comparing the number of direct children of each department and storing the largest value.
+
+The root department has a depth of 0. An empty tree displays zero departments, zero leaves, a height of N/A, and a maximum number of children of zero.
 
 10. TIME COMPLEXITY
 
