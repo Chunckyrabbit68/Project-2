@@ -290,7 +290,8 @@ void DepartmentTree::statisticsHelper(
     int depth,
     int& total,
     int& leaves,
-    int& height
+    int& height,
+    int& maxChildren
 ) const {
     if (current == nullptr) {
         return;
@@ -304,38 +305,48 @@ void DepartmentTree::statisticsHelper(
         leaves++;
     }
 
-    // Update the maximum depth (tree height)
+    // Update the maximum depth
     if (depth > height) {
         height = depth;
     }
 
+    // Update the maximum number of children
+    int children = static_cast<int>(current->children.size());
+
+    if (children > maxChildren) {
+        maxChildren = children;
+    }
+
     // Visit each child
     for (DepartmentNode* child : current->children) {
-        statisticsHelper(child, depth + 1, total, leaves, height);
+        statisticsHelper(child, depth + 1, total, leaves, height, maxChildren);
     }
 }
 
-// Displays total departments, leaves, and tree height
+// Displays department statistics
 void DepartmentTree::displayStatistics() const {
     if (root == nullptr) {
         cout << "No departments are loaded.\n";
         cout << "Total departments: 0\n";
         cout << "Leaf departments: 0\n";
         cout << "Tree height: N/A\n";
+        cout << "Maximum number of children: 0\n";
         return;
     }
 
     int total = 0;
     int leaves = 0;
     int height = 0;
+    int maxChildren = 0;
 
-    statisticsHelper(root, 0, total, leaves, height);
+    statisticsHelper(root, 0, total, leaves, height, maxChildren);
 
     cout << "Total departments: " << total << "\n";
     cout << "Leaf departments: " << leaves << "\n";
     cout << "Tree height: " << height << "\n";
+    cout << "Maximum number of children: " << maxChildren << "\n";
 }
-
+   
 
 // Loads department records from a text file
 void DepartmentTree::loadFromFile(const string& filename) {
