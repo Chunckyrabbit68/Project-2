@@ -39,20 +39,18 @@ The program tracks the hash table's capacity, total entries, and collision count
 The capacity is 11. The table does not resize, but each bucket can grow as additional facilities are inserted.
 
 4. FACILITY DATABASE
-
 The Facility class stores the ID, name, building, and category of each campus facility.
 
 The FacilityDatabase class handles reading facility records, validating IDs, rejecting duplicates, displaying facilities, and searching by ID, name, and category.
 
 Facilities are stored in a vector to preserve their original file order.
-
 Facility IDs must begin with F followed by exactly three digits.
 
 The program rejects invalid records and facilities referencing buildings that do not exist in the campus graph.
 
 Facility ID searches use the custom hash table instead of scanning all facility records.
 
-Facility name and category searches use linear search to examine each facility in the vector. Both searches are case insensitive and allow multiple matching facilities to be displayed.
+Facility name and category searches use linear search to examine each facility in the vector. Name searches use the string find function to support partial and complete name matching. Category searches match the complete category name. Both searches are case insensitive and allow multiple matching facilities to be displayed.
 
 The program displays the total number of matches and handles blank input and unsuccessful searches.
 
