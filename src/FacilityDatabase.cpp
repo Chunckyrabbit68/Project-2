@@ -216,9 +216,9 @@ void FacilityDatabase::searchFacilityByName(const std::string& input) const {
         std::cout << "Error: Facility name cannot be blank.\n";
         return;
     }
-
+// Searches for facilities by partial or complete name
     for (const Facility& facility : facilities) {
-        if (toUpper(facility.getName()) == name) {
+        if (toUpper(facility.getName()).find(name) != std::string::npos) {
             std::cout << "\nID: " << facility.getID() << "\n";
             std::cout << "Name: " << facility.getName() << "\n";
             std::cout << "Building: " << facility.getBuilding() << "\n";
