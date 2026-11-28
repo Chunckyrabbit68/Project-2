@@ -196,15 +196,16 @@ Level-order traversal uses a queue to visit departments one level at a time.
 
 The department statistics report displays:
 
-- Total number of departments
-- Number of leaf departments
-- Tree height
+Total number of departments
+Number of leaf departments
+Tree height
+Maximum number of children
 
 Dynamically allocated department nodes are released when the program exits.
 
 # TESTING
 
-The program was compiled and tested using GitHub Codespaces. The updated program was also compiled and tested using g++ with C++17 and compiler warnings enabled.
+The final program was successfully compiled and tested on UNT CSE CELL 17 using C++17 with compiler warnings enabled. The program was tested using the default data directory, case1, case2, and missing input files. Partial facility name matching and the updated department statistics were also tested successfully.
 
 The following features have been successfully tested:
 
