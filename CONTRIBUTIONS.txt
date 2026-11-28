@@ -28,6 +28,9 @@ Developed the custom hash table using separate chaining.
 
 Implemented facility ID searches and duplicate detection.
 
+Implemented facility name and category searches.
+
+Implemented the facility category report.
 Developed the campus graph using an adjacency list.
 
 Implemented building and connection file loading.
@@ -36,11 +39,19 @@ Implemented graph statistics and BFS reachability.
 
 Integrated the facility, graph, and department modules into the main program.
 
-Completed and integrated the department tree implementation using Nathan's initial work.
+Completed and integrated the initial department tree implementation using Nathan's initial work.
 
-Compiled and tested the program using GitHub Codespaces and UNT CELL.
+Integrated the final department traversal and statistics functions.
 
-Prepared the project documentation.
+Completed all 17 menu options.
+
+Implemented menu input validation and error handling.
+
+Compiled and tested the program using GitHub Codespaces and UNT CELL during Milestone 1.
+
+Prepared and updated the project documentation.
+
+Documented the time and space complexities of the data structures and algorithms.
 
 
 NATHAN NDUKWE
