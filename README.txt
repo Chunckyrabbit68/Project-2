@@ -158,9 +158,7 @@ Facility IDs are converted to uppercase before searching.
 
 Duplicate facility IDs are rejected.
 
-Facility name and category searches use linear search to find all matching facilities. Searches are case insensitive and use complete names or categories.
-
-The facility category report displays the number and percentage of facilities belonging to each category, along with the total number of facilities.
+Facility name and category searches use linear search to find all matching facilities. Name searches support case insensitive partial matching, while category searches match the complete category name regardless of capitalization
 
 ## CAMPUS GRAPH
 
