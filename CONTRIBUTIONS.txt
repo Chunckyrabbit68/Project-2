@@ -53,6 +53,9 @@ Prepared and updated the project documentation.
 
 Documented the time and space complexities of the data structures and algorithms.
 
+Reflection:
+My main responsibilities were developing the facility database, custom hash table, campus graph, and main menu. I used separate chaining to handle hash collisions and BFS to find reachable buildings. During the final milestone, I implemented facility searches, the facility category report, and integrated the remaining department tree functions. After reviewing the rubric, I added partial name matching and the maximum number of children to the department statistics. I also tested the program on CELL and updated the documentation. My biggest challenge was integrating everyone's work and making sure everything worked together.
+
 
 NATHAN NDUKWE
 
