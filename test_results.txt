@@ -408,15 +408,28 @@ FAIL
 70: Direct hash table duplicate detection	Reject duplicate IDs regardless of capitalization	Accepts the duplicate
 FAIL
 
+Test 71: Partial Facility Name Search
+Input: Menu option 3, room
+Expected: Display Main Reading Room, both Room 101 facilities, and Room 205. Total of 4 matches.
+Actual: All four matching facilities were displayed.
+Result: PASS
+
+Test 72: Maximum Number of Department Children
+Input: Menu option 15
+Expected: 7 departments, 4 leaf departments, tree height of 2, and maximum number of children of 2.
+Actual: All department statistics matched the expected results.
+Result: PASS
+
 TEST SUMMARY
 
 Result	Total
 
-Total tests	70
-Passed	66
+Total tests	72
+Passed	68
 Partial passes	1
 Failed	3
 
+KNOWN ISSUES
 When creating the first department, the program still asks for a parent even though none exists. Leaving the parent field blank allows the root department to be created correctly.
 
 The final program compiled successfully without errors or warnings.
